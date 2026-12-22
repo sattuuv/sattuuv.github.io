@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Satyendra Kumar | AI & Philosophy</title>
+    <title>Satyendra Kumar | Karyon AI Labs</title>
+    <meta name="description" content="Satyendra Kumar — builder of Karyon AI Labs: free open-source alternatives to paid AI and cloud tools, plus ClipVault, Newgen Esports, Forge and MLBB counter picks.">
+    <meta property="og:title" content="Satyendra Kumar | Karyon AI Labs">
+    <meta property="og:description" content="Replacing paid AI & cloud bills with free open-source tools. Ventures: ClipVault, Newgen Esports, Forge, Karyon AI Labs Reviews.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://sattuuv.github.io/">
     <!-- Tailwind CSS for layout utility -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Phosphor Icons for high-quality icons -->
     <script src="https://unpkg.com/@phosphor-icons/web"></script>
     <!-- Google Fonts: Inter and JetBrains Mono -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
-    
+
     <style>
         :root {
             --bg-color: #030712; /* Very dark slate */
@@ -36,7 +41,7 @@
         .bento-grid {
             display: grid;
             grid-template-columns: repeat(4, 1fr);
-            grid-template-rows: repeat(4, minmax(100px, auto));
+            grid-auto-rows: minmax(100px, auto);
             gap: 1rem;
             max-width: 1200px;
             width: 100%;
@@ -66,7 +71,7 @@
             left: 0;
             border-radius: inherit;
             background: radial-gradient(
-                800px circle at var(--mouse-x) var(--mouse-y), 
+                800px circle at var(--mouse-x) var(--mouse-y),
                 rgba(255, 255, 255, 0.06),
                 transparent 40%
             );
@@ -87,11 +92,10 @@
         /* Specific Grid Placements */
         .col-span-2 { grid-column: span 2; }
         .row-span-2 { grid-row: span 2; }
-        
+
         @media (max-width: 768px) {
             .bento-grid {
                 grid-template-columns: 1fr;
-                grid-template-rows: auto;
             }
             .col-span-2, .row-span-2 {
                 grid-column: span 1;
@@ -104,7 +108,7 @@
             font-weight: 600;
             letter-spacing: -0.02em;
         }
-        
+
         .font-mono {
             font-family: 'JetBrains Mono', monospace;
         }
@@ -160,17 +164,12 @@
 <body>
 
     <div class="bento-grid" id="cards">
-        
+
         <!-- Profile Card -->
         <div class="card col-span-2 row-span-2">
             <div class="content flex flex-col justify-between h-full">
                 <div class="flex items-start justify-between">
                     <div class="avatar-glow w-20 h-20 rounded-full bg-gray-800 border-2 border-gray-700 flex items-center justify-center overflow-hidden">
-                        <!-- 
-                            UPDATED: This now pulls your image directly from GitHub! 
-                            If you want a custom file, change src to "profile.jpg" 
-                            and upload a file named profile.jpg to your repo.
-                        -->
                         <img src="profile.jpg" alt="Satyendra Kumar" class="w-full h-full object-cover">
                     </div>
                     <div class="bg-green-500/10 text-green-400 px-3 py-1 rounded-full text-xs font-mono flex items-center gap-2 border border-green-500/20">
@@ -178,13 +177,14 @@
                         Open for Work
                     </div>
                 </div>
-                
+
                 <div class="mt-8">
                     <h1 class="text-4xl font-bold mb-2 gradient-text">Satyendra Kumar</h1>
-                    <p class="text-xl text-gray-400 font-light">@sattuuv</p>
+                    <p class="text-xl text-gray-400 font-light">@sattuuv · Karyon AI Labs</p>
                     <p class="mt-4 text-gray-300 leading-relaxed">
-                        Merging the rigor of <span class="text-white font-medium">Philosophy</span> with the speed of <span class="text-white font-medium">AI Engineering</span>. 
-                        Building intelligent web apps at Banaras Hindu University.
+                        BHU Varanasi graduate building <span class="text-white font-medium">Karyon AI Labs</span> —
+                        replacing paid AI &amp; cloud bills with <span class="text-white font-medium">free open-source tools</span>,
+                        and shipping the apps, guides and ventures under it.
                     </p>
                 </div>
             </div>
@@ -194,13 +194,13 @@
         <div class="card">
             <div class="content flex flex-col justify-center items-center h-full text-center">
                 <i class="ph-duotone ph-student text-4xl mb-4 text-indigo-400"></i>
-                <h3 class="font-bold text-lg">BHU Main Campus</h3>
-                <p class="text-sm text-gray-500 font-mono mt-1">Varanasi, India</p>
+                <h3 class="font-bold text-lg">BHU Varanasi</h3>
+                <p class="text-sm text-gray-500 font-mono mt-1">Varanasi · Patna, India</p>
             </div>
         </div>
 
         <!-- Socials: GitHub -->
-        <a href="https://github.com/sattuuv" target="_blank" class="card group hover:cursor-pointer">
+        <a href="https://github.com/sattuuv" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
             <div class="content flex flex-col justify-between h-full">
                 <div class="flex justify-between items-start">
                     <i class="ph-fill ph-github-logo text-3xl group-hover:text-white transition-colors"></i>
@@ -213,87 +213,148 @@
             </div>
         </a>
 
+        <!-- Main brand: Karyon AI Labs -->
+        <a href="https://karyonailabs.org" target="_blank" rel="noopener" class="card col-span-2 group hover:cursor-pointer">
+            <div class="content h-full flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                    <div class="w-10 h-10 rounded bg-indigo-500/20 flex items-center justify-center text-indigo-400">
+                        <i class="ph-bold ph-flask text-xl"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
+                </div>
+                <div class="mt-4">
+                    <h3 class="text-2xl font-bold">Karyon AI Labs</h3>
+                    <p class="text-sm text-gray-400 mt-1">The umbrella brand — free AI &amp; dev tools instead of paid bills.</p>
+                    <p class="text-xs text-gray-500 font-mono mt-2">karyonailabs.org</p>
+                </div>
+            </div>
+        </a>
+
         <!-- Tech Stack -->
         <div class="card col-span-2">
             <div class="content">
                 <h3 class="text-sm font-mono text-gray-500 uppercase tracking-wider mb-4">The Stack</h3>
                 <div class="flex flex-wrap gap-2">
-                    <span class="pill">Python</span>
                     <span class="pill">TypeScript</span>
+                    <span class="pill">Python</span>
+                    <span class="pill">Angular</span>
                     <span class="pill">React</span>
                     <span class="pill">Tailwind</span>
-                    <span class="pill">OpenAI API</span>
-                    <span class="pill">LangChain</span>
-                    <span class="pill">V0.dev</span>
-                    <span class="pill">Cursor</span>
+                    <span class="pill">Cloudflare</span>
+                    <span class="pill">Supabase</span>
+                    <span class="pill">GitHub</span>
                 </div>
             </div>
         </div>
 
-        <!-- Specialization -->
-        <div class="card col-span-2 row-span-2">
-            <div class="content h-full flex flex-col">
-                <div class="mb-auto">
-                    <h3 class="text-2xl font-bold mb-2">Vibe Coding</h3>
-                    <p class="text-gray-400 text-sm">
-                        "Vibe coding" isn't just writing syntax; it's about orchestration. I use LLMs to translate abstract philosophical concepts into concrete functional code.
-                    </p>
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/karyonailabs" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
+            <div class="content flex flex-col justify-between h-full">
+                <div class="flex justify-between items-start">
+                    <i class="ph-fill ph-instagram-logo text-3xl group-hover:text-white transition-colors"></i>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
                 </div>
-                
-                <div class="mt-6 space-y-3">
-                    <div class="bg-gray-800/50 p-3 rounded-lg border border-gray-700/50 flex items-center gap-3">
-                        <i class="ph-duotone ph-brain text-purple-400 text-xl"></i>
-                        <div>
-                            <h4 class="text-sm font-bold text-white">Generative Logic</h4>
-                            <p class="text-xs text-gray-500">Automated reasoning systems</p>
-                        </div>
-                    </div>
-                    <div class="bg-gray-800/50 p-3 rounded-lg border border-gray-700/50 flex items-center gap-3">
-                        <i class="ph-duotone ph-lightning text-yellow-400 text-xl"></i>
-                        <div>
-                            <h4 class="text-sm font-bold text-white">Rapid Prototyping</h4>
-                            <p class="text-xs text-gray-500">Idea to deployed app in hours</p>
-                        </div>
-                    </div>
+                <div>
+                    <h3 class="font-mono text-sm text-gray-400">Instagram</h3>
+                    <p class="text-lg font-bold">@karyonailabs</p>
                 </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Project 1 -->
-        <div class="card">
+        <!-- Venture: Forge -->
+        <a href="https://forge.karyonailabs.org" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
             <div class="content h-full flex flex-col justify-between">
-                <div class="w-8 h-8 rounded bg-blue-500/20 flex items-center justify-center text-blue-400 mb-4">
-                    <i class="ph-bold ph-code"></i>
+                <div class="flex justify-between items-start">
+                    <div class="w-8 h-8 rounded bg-orange-500/20 flex items-center justify-center text-orange-400 mb-4">
+                        <i class="ph-bold ph-hammer"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
                 </div>
                 <div>
-                    <h3 class="font-bold">AI Web Gen</h3>
-                    <p class="text-xs text-gray-500 mt-1">Prompt-to-UI engine</p>
+                    <h3 class="font-bold">Forge</h3>
+                    <p class="text-xs text-gray-500 mt-1">Shippable apps &amp; bots, showcased</p>
+                    <p class="text-xs text-gray-600 font-mono mt-1">forge.karyonailabs.org</p>
                 </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Project 2 -->
-        <div class="card">
-             <div class="content h-full flex flex-col justify-between">
-                <div class="w-8 h-8 rounded bg-pink-500/20 flex items-center justify-center text-pink-400 mb-4">
-                    <i class="ph-bold ph-book-open"></i>
+        <!-- Venture: MLBB counter picks -->
+        <a href="https://mlbb.karyonailabs.org" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
+            <div class="content h-full flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                    <div class="w-8 h-8 rounded bg-blue-500/20 flex items-center justify-center text-blue-400 mb-4">
+                        <i class="ph-bold ph-sword"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
                 </div>
                 <div>
-                    <h3 class="font-bold">PhiloSolve</h3>
-                    <p class="text-xs text-gray-500 mt-1">Logic Visualizer</p>
+                    <h3 class="font-bold">MLBB Counter Picks</h3>
+                    <p class="text-xs text-gray-500 mt-1">Counter heroes, items &amp; draft tips</p>
+                    <p class="text-xs text-gray-600 font-mono mt-1">mlbb.karyonailabs.org</p>
                 </div>
             </div>
-        </div>
+        </a>
 
-        <!-- Contact / Email -->
-        <a href="mailto:contact@example.com" class="card col-span-2 flex-row items-center justify-between group hover:cursor-pointer">
+        <!-- Venture: ClipVault -->
+        <a href="https://clipvaultclippings.com" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
+            <div class="content h-full flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                    <div class="w-8 h-8 rounded bg-red-500/20 flex items-center justify-center text-red-400 mb-4">
+                        <i class="ph-bold ph-scissors"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold">ClipVault</h3>
+                    <p class="text-xs text-gray-500 mt-1">Clipping platform for creators &amp; clippers</p>
+                    <p class="text-xs text-gray-600 font-mono mt-1">clipvaultclippings.com</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Venture: Newgen Esports -->
+        <a href="https://newgen.page" target="_blank" rel="noopener" class="card group hover:cursor-pointer">
+            <div class="content h-full flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                    <div class="w-8 h-8 rounded bg-green-500/20 flex items-center justify-center text-green-400 mb-4">
+                        <i class="ph-bold ph-game-controller"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold">Newgen Esports</h3>
+                    <p class="text-xs text-gray-500 mt-1">Free Fire esports team (nwg)</p>
+                    <p class="text-xs text-gray-600 font-mono mt-1">newgen.page</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Venture: Reviews / Guides -->
+        <a href="https://guides.karyonailabs.org" target="_blank" rel="noopener" class="card col-span-2 group hover:cursor-pointer">
+            <div class="content h-full flex flex-col justify-between">
+                <div class="flex justify-between items-start">
+                    <div class="w-8 h-8 rounded bg-pink-500/20 flex items-center justify-center text-pink-400 mb-4">
+                        <i class="ph-bold ph-book-open"></i>
+                    </div>
+                    <i class="ph ph-arrow-up-right text-gray-500 group-hover:text-white transition-colors"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold">Karyon AI Labs Reviews</h3>
+                    <p class="text-xs text-gray-500 mt-1">Guides to free tiers &amp; open-source replacements for paid AI/cloud tools</p>
+                    <p class="text-xs text-gray-600 font-mono mt-1">guides.karyonailabs.org</p>
+                </div>
+            </div>
+        </a>
+
+        <!-- Contact: via the main site (no placeholder email) -->
+        <a href="https://karyonailabs.org" target="_blank" rel="noopener" class="card col-span-2 flex-row items-center justify-between group hover:cursor-pointer">
             <div class="content flex items-center gap-4">
                 <div class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center">
-                    <i class="ph-fill ph-envelope-simple text-xl text-gray-300"></i>
+                    <i class="ph-fill ph-paper-plane-tilt text-xl text-gray-300"></i>
                 </div>
                 <div>
                     <h3 class="font-bold text-white group-hover:text-indigo-400 transition-colors">Let's Collaborate</h3>
-                    <p class="text-xs text-gray-500">Open for freelance & projects</p>
+                    <p class="text-xs text-gray-500">Reach me via karyonailabs.org · open for freelance &amp; projects</p>
                 </div>
             </div>
             <i class="ph-bold ph-arrow-right text-gray-500 group-hover:translate-x-1 transition-transform"></i>
@@ -306,7 +367,7 @@
         const cards = document.getElementById('cards');
 
         cards.onmousemove = e => {
-            for(const card of document.getElementsByClassName("card")) {
+            for (const card of document.getElementsByClassName("card")) {
                 const rect = card.getBoundingClientRect(),
                       x = e.clientX - rect.left,
                       y = e.clientY - rect.top;
